@@ -1,6 +1,7 @@
 # Detecção de Spam em SMS com Redes Neurais (MLP + Embeddings)
 
 Protótipo desenvolvido para a disciplina de Redes Neurais com o objetivo de classificar automaticamente mensagens SMS como legítimas ou fraudulentas (**Spam**), utilizando representações semânticas densas e uma rede neural Perceptron Multicamadas (**MLP**).
+Utilizamos Gemini IA para auxiliar no projeto.
 
 ---
 
