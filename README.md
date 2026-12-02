@@ -64,10 +64,3 @@ Protótipo desenvolvido para a disciplina de Redes Neurais com o objetivo de cla
 1. Abra o arquivo `Deteccao_Spam_SMS.ipynb` no [Google Colab](https://colab.research.google.com/).
 2. No menu superior, clique em Ambiente de execução > Executar tudo.
 3. O notebook instalará as dependências, baixará o dataset automaticamente, treinará os modelos e executará os testes de classificação ao final.
-
-### Localmente
-```bash
-https://github.com/thiagolima99/Projeto-Redes-Neurais
-cd seu-repositorio
-pip install sentence-transformers scikit-learn tensorflow pandas numpy matplotlib seaborn jupyter
-jupyter notebook Deteccao_Spam_SMS_Colab_Enxuto.ipynb
