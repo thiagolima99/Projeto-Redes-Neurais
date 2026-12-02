@@ -7,11 +7,11 @@ Utilizamos Gemini IA para auxiliar no projeto.
 
 ## Integrantes
 
-- Carlos Ricardo
-- Igor Cerqueira
-- João Amorim
-- Samuel Falcão
-- Thiago de Lima Gomes
+- CARLOS RICARDO ROCHA CAVALCANTI - 01604083
+- THIAGO DE LIMA GOMES - 01748300
+- JOÃO VICTOR DE AMORIM SILVA - 01764965
+- SAMUEL SILVA GUIMARÃES FALCÃO - 01789368
+- IGOR CERQUEIRA PARANHOS BRETAS - 01708788
 
 ---
 
